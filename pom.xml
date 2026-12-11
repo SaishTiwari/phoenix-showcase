@@ -17,6 +17,7 @@
     <groupId>com.showcase</groupId>
     <artifactId>phoenix-showcase</artifactId>
     <version>1.0.0-SNAPSHOT</version>
+
     <packaging>pom</packaging>
 
     <name>Phoenix Showcase</name>
@@ -24,6 +25,7 @@
     <modules>
         <module>order-service</module>
         <module>inventory-service</module>
+        <module>payment-service</module>
     </modules>
 
     <properties>
